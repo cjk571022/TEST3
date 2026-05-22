@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍁 霞喀羅古道兩日遊・活動簡章 🍁</title>
+    <style>
+        :root {
+            --primary-color: #a0522d;
+            --secondary-color: #cd853f;
+            --bg-color: #fdfaf6;
+            --text-color: #3e2723;
+            --card-bg: #ffffff;
+            --border-color: #e0d4c3;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Microsoft JhengHei", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(62, 39, 35, 0.05);
+            border: 1px solid var(--border-color);
+        }
+
+        /* 標題樣式 */
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px dashed var(--secondary-color);
+            padding-bottom: 20px;
+        }
+
+        .header h1 {
+            color: var(--primary-color);
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 16px;
+            color: #6d4c41;
+            font-style: italic;
+        }
+
+        /* 區塊通用樣式 */
+        h2 {
+            color: var(--primary-color);
+            font-size: 20px;
+            margin: 30px 0 15px 0;
+            padding-left: 8px;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        h3 {
+            color: var(--secondary-color);
+            font-size: 16px;
+            margin: 20px 0 10px 0;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        /* 列表樣式 */
+        ul {
+            list-style-type: none;
+            margin-bottom: 20px;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        ul li::before {
+            content: "•";
+            color: var(--secondary-color);
+            font-weight: bold;
+            font-size: 18px;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        /* 表格樣式 */
+        .table-responsive {
+            overflow-x: auto;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            background: #fffdfb;
+        }
+
+        th, td {
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f5ede3;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        tr:nth-child(even) {
+            background-color: #faf6f0;
+        }
+
+        .remark {
+            font-size: 13px;
+            color: #8d6e63;
+            font-style: italic;
+        }
+
+        /* 行程時間軸 */
+        .timeline {
+            margin-bottom: 25px;
+            padding-left: 10px;
+        }
+
+        .timeline-item {
+            margin-bottom: 8px;
+            display: flex;
+        }
+
+        .timeline-time {
+            font-weight: bold;
+            color: var(--primary-color);
+            min-width: 65px;
+            flex-shrink: 0;
+        }
+
+        /* 裝備清單複選框 */
+        .checklist-group {
+            background-color: #faf6f0;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .check-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+
+        .check-item input[type="checkbox"] {
+            margin-right: 10px;
+            margin-top: 5px;
+            accent-color: var(--primary-color);
+        }
+
+        /* 內嵌表單區塊 */
+        .iframe-section {
+            margin-top: 40px;
+            border-top: 2px dashed var(--border-color);
+            padding-top: 30px;
+        }
+
+        .iframe-container {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            padding-top: 120%; /* 調整高度比例以容納表單 */
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+        }
+
+        .iframe-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            .container { padding: 20px 15px; }
+            .header h1 { font-size: 22px; }
+            .iframe-container { padding-top: 160%; } /* 手機端表單會拉長 */
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>🍁 霞喀羅古道兩日遊・活動簡章 🍁</h1>
+        <p>最美歷史國家步道！讓我們一起走入泰雅族與日治時期的時空隧道，穿梭在絕美的竹林與吊橋之間，享受森林芬多精的洗禮。</p>
+    </div>
+
+    <h2>📌 活動基本資訊</h2>
+    <ul>
+        <li><strong>活動日期</strong>：2026 年 5 月 29 日（五）～ 5 月 30 日（六），兩天一夜</li>
+        <li><strong>集合時間</strong>：<strong>05:40 集合，06:00 準時出發</strong>（逾時不候，請務必提早出門）</li>
+        <li><strong>集合地點</strong>：<strong>台北車站 M8 公園路出口</strong></li>
+        <li><strong>活動路線</strong>：霞喀羅古道全段（石鹿端進 ➡️ 養老端出，約 22 公里）</li>
+        <li><strong>活動難度</strong>：⭐⭐⭐（中級健行，需有基本體能與15k以上的步行經驗，全程需自行背負個人裝備與睡袋帳篷）</li>
+    </ul>
+
+    <h2>💰 費用說明與分攤試算</h2>
+    <p>本活動採「固定行政費 + 車資均攤」模式，公開透明：</p>
+    <ul>
+        <li><strong>個人費用（固定）</strong>：<strong>NT$ 1,500 / 人</strong><br>
+        <span class="remark">*包含：活動協調與行政、入山證申請、公共保險（旅平險）、Day 1 晚餐與 Day 2 早餐伙食（若採協作包餐模式）、行政雜支。*</span></li>
+        <li><strong>車資費用（均攤）</strong>：<strong>NT$ 13,000 / 全車</strong>（由所有參與團員平均分擔）</li>
+    </ul>
+
+    <h3>💡 車資分攤與預估總額對照表：</h3>
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>報名人數 (不含司機)</th>
+                    <th>每人均攤車資</th>
+                    <th>預估每人總費用</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>7 人</strong></td>
+                    <td>NT$ 1,857</td>
+                    <td><strong>NT$ 3,357</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>8 人</strong></td>
+                    <td>NT$ 1,625</td>
+                    <td><strong>NT$ 3,125</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>9 人</strong></td>
+                    <td>NT$ 1,444</td>
+                    <td><strong>NT$ 2,944</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>10 人</strong></td>
+                    <td>NT$ 1,300</td>
+                    <td><strong>NT$ 2,800</strong></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <p class="remark">*備註：最終均攤費用將依實際出發當天的繳費人數為準。*</p>
+
+    <h2>🗺️ 預計行程規劃 (經典 A 進 B 出)</h2>
+    <p class="remark">*（實際行程時間可能因隊員體能與路況彈性調整）*</p>
+
+    <h3>🗓️ Day 1 (5/29)：台北 ➡️ 石鹿登山口 ➡️ 白石駐在所</h3>
+    <div class="timeline">
+        <div class="timeline-item"><div class="timeline-time">05:40</div><div>台北車站 M8 出口集合</div></div>
+        <div class="timeline-item"><div class="timeline-time">06:00</div><div>準時發車（國道往新竹五峰）</div></div>
+        <div class="timeline-item"><div class="timeline-time">09:30</div><div>抵達「石鹿登山口」，整裝、暖身、行前說明</div></div>
+        <div class="timeline-item"><div class="timeline-time">10:00</div><div>起登！出發</div></div>
+        <div class="timeline-item"><div class="timeline-time">12:00</div><div>抵達 楢山（青山）駐在所（午餐自理，請自備行動糧）</div></div>
+        <div class="timeline-item"><div class="timeline-time">15:00</div><div>抵達 <strong>白石駐在所營地</strong></div></div>
+        <div class="timeline-item"><div class="timeline-time">16:00</div><div>紮營、營地建設</div></div>
+        <div class="timeline-item"><div class="timeline-time">17:30</div><div>營地晚餐（星空下的美味晚餐）、交流時間</div></div>
+        <div class="timeline-item"><div class="timeline-time">21:00</div><div>晚安，枕著山林入眠</div></div>
+    </div>
+
+    <h3>🗓️ Day 2 (5/30)：白石駐在所 ➡️ 養老登山口 ➡️ 台北</h3>
+    <div class="timeline">
+        <div class="timeline-item"><div class="timeline-time">06:00</div><div>起床、享用早餐、拔營、整理裝備</div></div>
+        <div class="timeline-item"><div class="timeline-time">07:30</div><div>出發，挑戰著名的 <strong>白石吊橋</strong></div></div>
+        <div class="timeline-item"><div class="timeline-time">10:30</div><div>抵達 馬鞍駐在所（稍作休息，欣賞黃金竹林與楓香林舊址）</div></div>
+        <div class="timeline-item"><div class="timeline-time">13:00</div><div>抵達 <strong>養老登山口</strong>（全段終點，慶祝完登！）</div></div>
+        <div class="timeline-item"><div class="timeline-time">13:30</div><div>搭乘接駁車下山，前往內灣或竹東吃慶功宴（自費）</div></div>
+        <div class="timeline-item"><div class="timeline-time">18:00</div><div>預計返抵台北車站，互道珍重再見！</div></div>
+    </div>
+
+    <h2>🎒 建議裝備清單</h2>
+    <p class="remark">請依「輕量化」原則打包，兩天一夜個人背負不宜過重。</p>
+
+    <h3>必帶基本裝備</h3>
+    <div class="checklist-group">
+        <label class="check-item"><input type="checkbox"><span><strong>大背包 (35-50L)</strong>：需裝得下個人所有物品（含防水背包套）。</span></label>
+        <label class="check-item"><input type="checkbox"><span><strong>登山鞋 / 防滑健行鞋</strong>：建議搭配厚登山襪。</span></label>
+        <label class="check-item"><input type="checkbox"><span><strong>雨具</strong>：兩截式雨衣雨褲（禁止使用一次性輕便雨衣）。</span></label>
+        <label class="check-item"><input type="checkbox"><span><strong>頭燈</strong>：必帶，並確認電力充足，最好有備用電池。</span></label>
+        <label class="check-item"><input type="checkbox"><span><strong>個人餐具</strong>：鋼杯、碗筷（山上不提供一次性餐具）。</span></label>
+        <label class="check-item"><input type="checkbox"><span><strong>飲水</strong>：建議準備 1.5 - 2 公升（沿途過濾或營地補水）。</span></label>
+        <label class="check-item"><input type="checkbox"><span><strong>行動糧 / 午餐</strong>：準備兩天的午餐（如麵包、飯糰、堅果、肉乾、能量棒）。</span></label>
+        <label class="check-item"><input type="checkbox"><span><strong>健保卡及個人常用藥品</strong>。</span></label>
+    </div>
+
+    <h3>露營相關（可協調是否由協作提供或自備）</h3>
+    <div class="checklist-group">
+        <label class="check-item"><input type="checkbox"><span>睡袋（建議舒適溫度）</span></label>
+        <label class="check-item"><input type="checkbox"><span>睡墊（充氣或蛋巢墊）</span></label>
+        <label class="check-item"><input type="checkbox"><span>帳篷（依隊伍分配，建議多人分擔重量）</span></label>
+    </div>
+
+    <h3>穿著建議（洋蔥式穿法）</h3>
+    <div class="checklist-group">
+        <label class="check-item"><input type="checkbox"><span><strong>底層</strong>：排汗排熱長袖排汗衣（嚴禁純棉材質）。</span></label>
+        <label class="check-item"><input type="checkbox"><span><strong>中層</strong>：保暖刷毛衣或輕量羽絨衣（營地夜晚氣溫較低）。</span></label>
+        <label class="check-item"><input type="checkbox"><span><strong>外層</strong>：防風防水防潑水外套。</span></label>
+        <label class="check-item"><input type="checkbox"><span><strong>褲子</strong>：耐磨伸縮登山褲。</span></label>
+        <label class="check-item"><input type="checkbox"><span><strong>其他</strong>：遮陽帽、保暖毛帽、登山杖（至少一支）、工作手套。</span></label>
+    </div>
+
+    <h2>⚠️ 注意事項與安全守則</h2>
+    <ul>
+        <li><strong>1. 無痕山林 (LNT)</strong>：請遵守無痕山林原則，所有個人產生的垃圾（包含果皮、衛生紙、廚餘）請一律自行帶下山。</li>
+        <li><strong>2. 體能要求</strong>：霞喀羅古道全段雖起伏不大，但 22 公路的重裝行走仍有相當挑戰，請在出發前做好體能與負重訓練。</li>
+        <li><strong>3. 天候因素</strong>：若出發前氣象局發布豪大雨特報、颱風警報，或林務局公告封閉步道，主辦人有權宣布延期或取消。</li>
+        <li><strong>4. 團隊行動</strong>：活動期間切勿私自脫隊、超越前鋒或落後後衛，安全是回家的唯一道路。</li>
+        <li><strong>5. 報名手續</strong>：請填寫以下報名表，收到繳費通知後，請於期限內匯款，以利申請入山證與預訂接駁車。</li>
+    </ul>
+
+    <div class="iframe-section">
+        <h2 style="margin-top:0; border-left-color: var(--primary-color);">📝 報名表單</h2>
+        <p class="remark">請直接在下方欄位內填寫報名資料，填寫完成後點擊表單內的「提交」按鈕即可。</p>
+        <div class="iframe-container">
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeu10iKJS_ne99Un80SCwriE1FpyZZCHBK4F3UFkjgBqBMECQ/viewform?embedded=true" width="640" height="900" frameborder="0" marginheight="0" marginwidth="0">載入中…</iframe>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
